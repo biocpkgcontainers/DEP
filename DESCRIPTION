@@ -1,6 +1,6 @@
 Package: DEP
 Title: Differential Enrichment analysis of Proteomics data
-Version: 4.0.0
+Version: 4.1.0
 Authors@R: c(
     person("Jelmer", "Dijkstra", email = "protechrobioMV@gmail.com", role = c("aut", "cre")),
     person("Arne", "Smits", email = "smits.arne@gmail.com", role = "aut"),
